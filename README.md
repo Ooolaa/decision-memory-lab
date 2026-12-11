@@ -14,9 +14,37 @@
 > 換成董事會、投資委員會或任何有紀錄的決策場域，方法本身不變。
 
 <p align="center">
+  <a href="https://ooolaa.github.io/decision-memory-lab/dist/FOMC_RAG_Vote_Simulator.html"><img src="https://img.shields.io/badge/%E2%96%B6_%E7%B7%9A%E4%B8%8A%E8%A9%A6%E7%8E%A9-Live_demo-2ea44f?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/%E9%9B%B6%E5%AE%89%E8%A3%9D-zero_install-blue?style=for-the-badge" alt="Zero install">
+</p>
+
+<p align="center">
   <img src="docs/screenshots/07-member-detail.png" width="100%"
        alt="FOMC 會議現場：12 位委員的席次、3 位舉手反對，右欄展開 Neel Kashkari 的異議理由與原文引證">
 </p>
+
+<details>
+<summary><b>In English</b></summary>
+
+**Organisations don't forget the data; they forget why they decided.** Decision
+Memory Lab stores each major decision as a traceable **DecisionTrace**: the
+numbers on the table, the options, who backed and who opposed what, and the
+assumptions holding it up. When the first contrary evidence appears, it
+reopens the discussion.
+
+We benchmark the method on the **FOMC**, one of the few decision bodies that
+publishes its pre-meeting data, debate, individual votes and minutes, so every
+claim can be back-tested. On a frozen 45-meeting test set, an LLM given only
+the meeting date already called the rate direction 91.1% of the time, so we do
+not sell direction accuracy. The signal is in **who dissents**: per-member
+dissent F1 rose from 0.107 to 0.311 once members were named and their own past
+words retrieved.
+
+The [offline simulator](https://ooolaa.github.io/decision-memory-lab/dist/FOMC_RAG_Vote_Simulator.html) covers 244 meetings and 3,553 passages, and runs
+in any browser with nothing to install. The method write-up is in
+[`docs/MODEL_zh-TW.md`](docs/MODEL_zh-TW.md) (Traditional Chinese).
+
+</details>
 
 ---
 
